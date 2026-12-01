@@ -1,27 +1,118 @@
-$(document).ready(function() {
+// DARK MODE
 
-    // Hover effect on portfolio cards
-    $(".feature-card").hover(
-        function() {
-            $(this).css("filter", "saturate(1.08)");
-        },
-        function() {
-            $(this).css("filter", "saturate(1)");
-        }
-    );
+var themeButton = document.getElementById("themeButton");
 
-    // Welcome interaction
-    $(".hero h1").on("click", function() {
-        $(this).toggleClass("title-highlight");
-    });
+if(localStorage.getItem("theme") === "dark"){
+    document.body.classList.add("dark");
+    themeButton.innerHTML = "☀️";
+}
 
-    // Highlight current navigation page
-    var page = window.location.pathname.split("/").pop() || "index.html";
+themeButton.onclick = function(){
 
-    $("nav a").each(function() {
-        if ($(this).attr("href") === page) {
-            $(this).addClass("active");
-        }
+    document.body.classList.toggle("dark");
+
+    if(document.body.classList.contains("dark")){
+        themeButton.innerHTML = "☀️";
+        localStorage.setItem("theme","dark");
+    }
+    else{
+        themeButton.innerHTML = "🌙";
+        localStorage.setItem("theme","light");
+    }
+
+};
+
+
+// PROJECT FILTER
+
+var filterButtons = document.querySelectorAll(".filter");
+var projects = document.querySelectorAll(".project-card");
+
+filterButtons.forEach(function(button){
+
+    button.onclick = function(){
+
+        filterButtons.forEach(function(item){
+            item.classList.remove("active");
+        });
+
+        button.classList.add("active");
+
+        var category = button.getAttribute("data-filter");
+
+        projects.forEach(function(project){
+
+            if(category === "all" ||
+               project.getAttribute("data-category") === category){
+
+                project.classList.remove("hide");
+
+            }
+            else{
+
+                project.classList.add("hide");
+
+            }
+
+        });
+
+    };
+
+});
+
+
+// SKILL BAR ANIMATION
+
+window.addEventListener("load",function(){
+
+    var skills = document.querySelectorAll(".skill-level");
+
+    skills.forEach(function(skill){
+
+        skill.style.width = skill.getAttribute("data-width");
+
     });
 
 });
+
+
+// SCROLL PROGRESS AND TOP BUTTON
+
+window.onscroll = function(){
+
+    var scrollTop = document.documentElement.scrollTop;
+
+    var pageHeight = document.documentElement.scrollHeight -
+                     document.documentElement.clientHeight;
+
+    var progress = 0;
+
+    if(pageHeight > 0){
+        progress = (scrollTop / pageHeight) * 100;
+    }
+
+    document.getElementById("progressBar").style.width =
+        progress + "%";
+
+    var topButton = document.getElementById("topButton");
+
+    if(scrollTop > 200){
+        topButton.style.display = "block";
+    }
+    else{
+        topButton.style.display = "none";
+    }
+
+};
+
+
+// BACK TO TOP
+
+document.getElementById("topButton").onclick = function(){
+
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+
+};

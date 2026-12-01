@@ -1,132 +1,340 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Resume | Chandana C M</title>
-<link rel="stylesheet" href="style.css">
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-<script src="script.js" defer></script>
+    <title>Chandana C M - Resume</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 25px 15px;
+            font-family: Arial, sans-serif;
+            background: #fff0f5;
+            color: #493746;
+        }
+
+        .resume-container {
+            max-width: 850px;
+            margin: 20px auto;
+            padding: 40px;
+            background: white;
+            border-top: 8px solid #bd5c91;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(100, 40, 80, 0.15);
+        }
+
+        .resume-header {
+            text-align: center;
+            padding: 25px;
+            background: #f9dce9;
+            border-radius: 10px;
+            margin-bottom: 25px;
+        }
+
+        .resume-header h1 {
+            color: #893e68;
+            font-family: Georgia, serif;
+            font-size: 32px;
+            margin: 5px;
+            letter-spacing: 2px;
+        }
+
+        .resume-header h3 {
+            color: #a34f7d;
+            margin: 10px;
+        }
+
+        .resume-header p {
+            margin-bottom: 0;
+        }
+
+        .resume-section {
+            margin-bottom: 25px;
+        }
+
+        .resume-section h2 {
+            color: #963f70;
+            font-size: 20px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e8a9c8;
+        }
+
+        .resume-section p {
+            line-height: 1.7;
+            font-size: 15px;
+        }
+
+        .education-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        .education-table th {
+            background: #bd5c91;
+            color: white;
+            padding: 13px;
+            text-align: left;
+        }
+
+        .education-table td {
+            padding: 12px;
+            border: 1px solid #edc6d9;
+        }
+
+        .education-table tr:nth-child(even) {
+            background: #fff2f7;
+        }
+
+        .skill-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-container span {
+            background: #f8d7e8;
+            color: #783b5d;
+            padding: 10px 17px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+
+        .project-box {
+            background: #fff7fa;
+            padding: 15px 20px;
+            margin: 15px 0;
+            border-left: 4px solid #bd5c91;
+            border-radius: 8px;
+        }
+
+        .project-box h3 {
+            color: #893e68;
+            font-size: 17px;
+        }
+
+        .resume-footer {
+            margin-top: 30px;
+            padding-top: 15px;
+            border-top: 1px solid #e8a9c8;
+        }
+
+        .signature {
+            text-align: right;
+            font-weight: bold;
+            margin-top: 25px;
+        }
+
+        .resume-buttons {
+            text-align: center;
+            margin: 25px auto;
+        }
+
+        .resume-buttons a,
+        .resume-buttons button {
+            display: inline-block;
+            padding: 12px 22px;
+            margin: 5px;
+            border: none;
+            border-radius: 25px;
+            background: #a64d79;
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .resume-buttons a:hover,
+        .resume-buttons button:hover {
+            background: #783b5d;
+        }
+
+        @media(max-width: 600px) {
+            .resume-container {
+                padding: 20px;
+            }
+
+            .resume-header h1 {
+                font-size: 25px;
+            }
+
+            .education-table {
+                font-size: 13px;
+            }
+
+            .education-table th,
+            .education-table td {
+                padding: 8px;
+            }
+        }
+
+        @media print {
+            @page {
+                size: A4;
+                margin: 15mm;
+            }
+
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .resume-container {
+                max-width: 100%;
+                margin: 0;
+                padding: 0;
+                box-shadow: none;
+                border: none;
+            }
+
+            .resume-buttons {
+                display: none;
+            }
+
+            .resume-section {
+                break-inside: avoid;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
-<header class="site-header">
-<a class="brand" href="index.html">bloom<span>.</span></a>
-<nav>
-<a href="index.html">Home</a>
-<a class="active" href="resume.html">Resume</a>
-<a href="biodata.html">Bio-data</a>
-</nav>
-</header>
+    <div class="resume-container">
 
-<main class="inner-page">
+        <div class="resume-header">
+            <h1>CHANDANA C M</h1>
+            <h3>Computer Science Engineering Student</h3>
+            <p>Rajeev Institute of Technology</p>
+        </div>
 
-<div class="page-top">
-<div>
-<p class="eyebrow">THE PROFESSIONAL SIDE</p>
-<h1>My <em>Resume</em></h1>
-<p class="page-lead">A snapshot of my education, interests and growing technical skills.</p>
-</div>
-<div class="mini-flower">✿</div>
-</div>
+        <div class="resume-section">
+            <h2>CAREER OBJECTIVE</h2>
+            <p>
+                To develop my technical knowledge and programming skills
+                and build a successful career in the software development
+                field. I aim to learn new technologies, improve my
+                problem-solving abilities and contribute to meaningful
+                projects.
+            </p>
+        </div>
 
-<section class="profile-strip">
-<div class="small-photo">
-<img src="photo.jpg" alt="Chandana" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-<span>CM</span>
-</div>
+        <div class="resume-section">
+            <h2>EDUCATIONAL QUALIFICATION</h2>
 
-<div>
-<h2>Chandana C M</h2>
-<p>Computer Science Engineering Student</p>
-<p class="contact-line">cc6672975@gmail.com &nbsp;·&nbsp; 9110463341</p>
-</div>
-</section>
+            <table class="education-table">
+                <tr>
+                    <th>Institution</th>
+                    <th>Qualification</th>
+                </tr>
 
-<div class="resume-layout">
+                <tr>
+                    <td>Rajeev Institute of Technology</td>
+                    <td>Computer Science Engineering</td>
+                </tr>
 
-<div class="resume-main">
+                <tr>
+                    <td>Mangalore PU College</td>
+                    <td>Pre-University Education</td>
+                </tr>
 
-<section class="content-card">
-<div class="section-label">01 / MY DIRECTION</div>
-<h2>Career Objective</h2>
-<p>To improve my technical knowledge and skills, gain practical experience and build a successful career through hard work and dedication.</p>
-</section>
+                <tr>
+                    <td>Government Girls High School</td>
+                    <td>Secondary Education</td>
+                </tr>
+            </table>
+        </div>
 
-<section class="content-card">
-<div class="section-label">02 / LEARNING PATH</div>
-<h2>Educational Qualification</h2>
+        <div class="resume-section">
+            <h2>TECHNICAL SKILLS</h2>
 
-<div class="timeline">
+            <div class="skill-container">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Python</span>
+                <span>MySQL</span>
+                <span>Web Development</span>
+            </div>
+        </div>
 
-<div class="timeline-item">
-<span class="timeline-dot"></span>
-<small>ENGINEERING</small>
-<h3>Computer Science Engineering</h3>
-<p>Rajeev Institute of Technology</p>
-</div>
+        <div class="resume-section">
+            <h2>PROJECTS</h2>
 
-<div class="timeline-item">
-<span class="timeline-dot"></span>
-<small>PRE-UNIVERSITY</small>
-<h3>PUC</h3>
-<p>Mangalore PU College</p>
-</div>
+            <div class="project-box">
+                <h3>1. Smart Hospital Token and Medicine Schedule Management System</h3>
 
-<div class="timeline-item">
-<span class="timeline-dot"></span>
-<small>SSLC</small>
-<h3>10th Standard</h3>
-<p>Government Girls High School</p>
-</div>
+                <p>
+                    A system designed to manage hospital tokens, doctor
+                    availability, prescriptions and medicine schedules.
+                    It aims to make hospital services more organized
+                    and convenient for patients.
+                </p>
 
-</div>
-</section>
+                <p><b>Technologies:</b> Python, MySQL, HTML and CSS</p>
+            </div>
 
-<section class="content-card">
-<div class="section-label">03 / WHAT I KNOW</div>
-<h2>Technical Skills</h2>
-<div class="skill-tags">
-<span>HTML</span>
-<span>CSS</span>
-<span>JavaScript</span>
-<span>Python</span>
-</div>
-</section>
+            <div class="project-box">
+                <h3>2. AI Agriculture Crop Price Prediction</h3>
 
-</div>
+                <p>
+                    A project concept focused on predicting agricultural
+                    crop prices using data analysis and machine learning
+                    techniques.
+                </p>
 
-<aside class="resume-side">
+                <p><b>Technology:</b> Python and Machine Learning</p>
+            </div>
+        </div>
 
-<div class="side-card">
-<span class="side-icon">✦</span>
-<h3>Achievements</h3>
-<p>Add your certificates, workshops and achievements here.</p>
-<small>UPDATE THIS SECTION</small>
-</div>
+        <div class="resume-section">
+            <h2>PERSONAL STRENGTHS</h2>
 
-<div class="side-card side-card-pink">
-<span class="side-icon">♡</span>
-<h3>Hobbies & Interests</h3>
-<p>Add your hobbies and interests here.</p>
-<small>YOUR PERSONAL TOUCH</small>
-</div>
+            <div class="skill-container">
+                <span>Quick Learning</span>
+                <span>Teamwork</span>
+                <span>Problem Solving</span>
+                <span>Time Management</span>
+                <span>Adaptability</span>
+            </div>
+        </div>
 
-</aside>
-</div>
+        <div class="resume-section">
+            <h2>AREAS OF INTEREST</h2>
 
-<div class="print-row">
-<button class="button button-dark" onclick="window.print()">Print Resume ↗</button>
-<a class="text-link" href="biodata.html">Next: Bio-data →</a>
-</div>
+            <p>
+                Web Development | Programming |
+                Database Management | Emerging Technologies
+            </p>
+        </div>
 
-</main>
+        <div class="resume-section">
+            <h2>DECLARATION</h2>
 
-<footer>
-<a class="brand footer-brand" href="index.html">bloom<span>.</span></a>
-<p>Made with curiosity by Chandana C M · 2026</p>
-<a href="index.html">Home ↑</a>
-</footer>
+            <p>
+                I hereby declare that the information provided above
+                is true to the best of my knowledge.
+            </p>
+        </div>
+
+        <div class="resume-footer">
+            <p><b>Place:</b> __________________</p>
+            <p><b>Date:</b> __________________</p>
+
+            <p class="signature">Signature: Chandana C M</p>
+        </div>
+
+    </div>
+
+    <div class="resume-buttons">
+        <a href="index.html">Back to Portfolio</a>
+        <button onclick="window.print()">Download Resume PDF</button>
+    </div>
 
 </body>
 </html>
