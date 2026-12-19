@@ -1,213 +1,112 @@
+```html
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Chandana - Biodata</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+    <title>Biodata | Chandana C M</title>
 
-        body {
-            margin: 0;
-            padding: 30px 15px;
-            font-family: Arial, sans-serif;
-            background: #fff0f5;
-            color: #513044;
-        }
-
-        .biodata-container {
-            max-width: 850px;
-            margin: 20px auto;
-            background: white;
-            padding: 35px;
-            border-radius: 15px;
-            box-shadow: 0 5px 20px rgba(120, 50, 90, 0.15);
-            border-top: 7px solid #c45b91;
-        }
-
-        .biodata-header {
-            text-align: center;
-            background: #f8d7e8;
-            padding: 20px;
-            border-radius: 12px;
-            margin-bottom: 25px;
-        }
-
-        .biodata-header h1 {
-            color: #8e3f6b;
-            font-family: Georgia, serif;
-            margin: 0;
-            font-size: 32px;
-        }
-
-        .biodata-header p {
-            color: #75445f;
-            margin-bottom: 0;
-        }
-
-        .biodata-photo {
-            text-align: center;
-            margin: 20px 0;
-        }
-
-        .biodata-photo img {
-            width: 150px !important;
-            height: 170px !important;
-            max-width: 150px !important;
-            object-fit: cover;
-            border: 5px solid #e8a9c8;
-            border-radius: 12px;
-            display: inline-block;
-            box-shadow: 0 4px 10px rgba(100, 40, 70, 0.2);
-        }
-
-        .biodata-section {
-            margin-top: 25px;
-        }
-
-        .biodata-section h2 {
-            color: #963f70;
-            font-size: 21px;
-            border-bottom: 2px solid #e8a9c8;
-            padding-bottom: 8px;
-        }
-
-        .details-box {
-            background: #fff7fa;
-            padding: 18px;
-            border-radius: 10px;
-            border-left: 4px solid #c45b91;
-        }
-
-        .details-box p {
-            padding: 8px;
-            margin: 5px 0;
-            border-bottom: 1px solid #f1dce7;
-            line-height: 1.5;
-        }
-
-        .details-box b {
-            color: #8e3f6b;
-            display: inline-block;
-            width: 135px;
-        }
-
-        .interest-container {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-        }
-
-        .interest-container span {
-            background: #f8d7e8;
-            color: #783b5d;
-            padding: 10px 16px;
-            border-radius: 20px;
-            font-size: 14px;
-        }
-
-        .back-button {
-            display: block;
-            width: fit-content;
-            margin: 30px auto 0;
-            padding: 12px 25px;
-            background: #a64d79;
-            color: white;
-            text-decoration: none;
-            border-radius: 25px;
-        }
-
-        .back-button:hover {
-            background: #783b5d;
-        }
-
-        @media (max-width: 600px) {
-            .biodata-container {
-                padding: 20px;
-            }
-
-            .biodata-header h1 {
-                font-size: 25px;
-            }
-
-            .details-box b {
-                width: auto;
-                display: block;
-            }
-        }
-
-        @media print {
-            body {
-                background: white;
-                padding: 0;
-            }
-
-            .biodata-container {
-                box-shadow: none;
-                border: none;
-                margin: 0 auto;
-            }
-
-            .back-button {
-                display: none;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <div class="biodata-container">
+<div class="document-page">
 
-        <div class="biodata-header">
-            <h1>MY BIODATA</h1>
-            <p>Personal Information and Background</p>
+    <div class="biodata-card">
+
+        <h1>PERSONAL BIODATA</h1>
+
+        <img src="photo.jpeg"
+             alt="Chandana C M">
+
+        <h2>Personal Information</h2>
+
+        <div class="detail-row">
+            <strong>Full Name</strong>
+            <span>:</span>
+            <span>Chandana C M</span>
         </div>
 
-        <div class="biodata-photo">
-            <img src="photo.jpeg" alt="Chandana Profile Photo">
+        <div class="detail-row">
+            <strong>Course</strong>
+            <span>:</span>
+            <span>Computer Science and Engineering</span>
         </div>
 
-        <div class="biodata-section">
-            <h2>Personal Details</h2>
-
-            <div class="details-box">
-                <p><b>Name:</b> Chandana C M</p>
-                <p><b>Course:</b> Computer Science Engineering</p>
-                <p><b>College:</b> Rajeev Institute of Technology</p>
-                <p><b>PU College:</b> Mangalore PU College</p>
-                <p><b>School:</b> Government Girls High School</p>
-            </div>
+        <div class="detail-row">
+            <strong>Current Institution</strong>
+            <span>:</span>
+            <span>Rajeev Institute of Technology</span>
         </div>
 
-        <div class="biodata-section">
-            <h2>Hobbies and Interests</h2>
+        <h2>Educational Background</h2>
 
-            <div class="interest-container">
-                <span>Learning New Technologies</span>
-                <span>Programming</span>
-                <span>Web Designing</span>
-                <span>Exploring New Ideas</span>
-            </div>
+        <div class="resume-item">
+            <h3>Engineering</h3>
+            <p>Computer Science and Engineering</p>
+            <p>Rajeev Institute of Technology</p>
         </div>
 
-        <div class="biodata-section">
-            <h2>Personal Strengths</h2>
-
-            <div class="interest-container">
-                <span>Quick Learner</span>
-                <span>Teamwork</span>
-                <span>Problem Solving</span>
-                <span>Time Management</span>
-            </div>
+        <div class="resume-item">
+            <h3>Pre-University Education</h3>
+            <p>Mangalore PU College</p>
         </div>
 
-        <a href="index.html" class="back-button">Back to Portfolio</a>
+        <div class="resume-item">
+            <h3>School Education</h3>
+            <p>Government Girls High School</p>
+        </div>
+
+        <h2>Technical Skills</h2>
+
+        <div class="resume-skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>PHP</span>
+            <span>Python</span>
+            <span>MySQL</span>
+        </div>
+
+        <h2>Online Profiles</h2>
+
+        <div class="detail-row">
+            <strong>GitHub</strong>
+            <span>:</span>
+            <span>
+                <a href="https://github.com/chandu-6421"
+                   target="_blank"
+                   style="color:#d6b76a;">
+                    chandu-6421
+                </a>
+            </span>
+        </div>
+
+        <div class="detail-row">
+            <strong>LinkedIn</strong>
+            <span>:</span>
+            <span>
+                <a href="https://in.linkedin.com/in/chandana-c-m-4b4214427"
+                   target="_blank"
+                   style="color:#d6b76a;">
+                    Chandana C M
+                </a>
+            </span>
+        </div>
+
+        <button class="print-btn" onclick="window.print()">
+            Download Biodata / Print
+        </button>
+
+        <button class="print-btn" onclick="history.back()">
+            Back to Portfolio
+        </button>
 
     </div>
+
+</div>
 
 </body>
 </html>

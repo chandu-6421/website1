@@ -1,118 +1,164 @@
+// MOBILE NAVIGATION
+
+const menuButton = document.getElementById("menuButton");
+const navLinks = document.getElementById("navLinks");
+
+menuButton.addEventListener("click", function () {
+
+    navLinks.classList.toggle("show");
+
+    menuButton.textContent =
+        navLinks.classList.contains("show") ? "✕" : "☰";
+
+});
+
+document.querySelectorAll("#navLinks a").forEach(function (link) {
+
+    link.addEventListener("click", function () {
+
+        navLinks.classList.remove("show");
+        menuButton.textContent = "☰";
+
+    });
+
+});
+
+
 // DARK MODE
 
-var themeButton = document.getElementById("themeButton");
+const themeButton = document.getElementById("themeButton");
 
-if(localStorage.getItem("theme") === "dark"){
-    document.body.classList.add("dark");
-    themeButton.innerHTML = "☀️";
+if (localStorage.getItem("portfolioTheme") === "dark") {
+
+    document.body.classList.add("dark-mode");
+    themeButton.textContent = "☀";
+
 }
 
-themeButton.onclick = function(){
+themeButton.addEventListener("click", function () {
 
-    document.body.classList.toggle("dark");
+    document.body.classList.toggle("dark-mode");
 
-    if(document.body.classList.contains("dark")){
-        themeButton.innerHTML = "☀️";
-        localStorage.setItem("theme","dark");
+    if (document.body.classList.contains("dark-mode")) {
+
+        localStorage.setItem("portfolioTheme", "dark");
+        themeButton.textContent = "☀";
+
+    } else {
+
+        localStorage.setItem("portfolioTheme", "light");
+        themeButton.textContent = "☾";
+
     }
-    else{
-        themeButton.innerHTML = "🌙";
-        localStorage.setItem("theme","light");
-    }
 
-};
+});
 
 
 // PROJECT FILTER
 
-var filterButtons = document.querySelectorAll(".filter");
-var projects = document.querySelectorAll(".project-card");
+const filterButtons = document.querySelectorAll(".filter-btn");
+const projectCards = document.querySelectorAll(".project-card");
 
-filterButtons.forEach(function(button){
+filterButtons.forEach(function (button) {
 
-    button.onclick = function(){
+    button.addEventListener("click", function () {
 
-        filterButtons.forEach(function(item){
-            item.classList.remove("active");
+        filterButtons.forEach(function (btn) {
+            btn.classList.remove("active");
         });
 
         button.classList.add("active");
 
-        var category = button.getAttribute("data-filter");
+        const filter = button.getAttribute("data-filter");
 
-        projects.forEach(function(project){
+        projectCards.forEach(function (card) {
 
-            if(category === "all" ||
-               project.getAttribute("data-category") === category){
+            const category = card.getAttribute("data-category");
 
-                project.classList.remove("hide");
-
-            }
-            else{
-
-                project.classList.add("hide");
-
+            if (filter === "all" || filter === category) {
+                card.style.display = "block";
+            } else {
+                card.style.display = "none";
             }
 
         });
 
-    };
-
-});
-
-
-// SKILL BAR ANIMATION
-
-window.addEventListener("load",function(){
-
-    var skills = document.querySelectorAll(".skill-level");
-
-    skills.forEach(function(skill){
-
-        skill.style.width = skill.getAttribute("data-width");
-
     });
 
 });
 
 
-// SCROLL PROGRESS AND TOP BUTTON
+// PROJECT POPUP
 
-window.onscroll = function(){
+const modal = document.getElementById("projectModal");
+const projectButtons = document.querySelectorAll(".project-btn");
+const closeModal = document.getElementById("closeModal");
 
-    var scrollTop = document.documentElement.scrollTop;
+projectButtons.forEach(function (button) {
 
-    var pageHeight = document.documentElement.scrollHeight -
-                     document.documentElement.clientHeight;
+    button.addEventListener("click", function () {
 
-    var progress = 0;
+        document.getElementById("modalTitle").textContent =
+            button.getAttribute("data-title");
 
-    if(pageHeight > 0){
-        progress = (scrollTop / pageHeight) * 100;
+        document.getElementById("modalDescription").textContent =
+            button.getAttribute("data-description");
+
+        document.getElementById("modalTechnologies").textContent =
+            button.getAttribute("data-tech");
+
+        modal.style.display = "flex";
+
+    });
+
+});
+
+closeModal.addEventListener("click", function () {
+    modal.style.display = "none";
+});
+
+window.addEventListener("click", function (event) {
+
+    if (event.target === modal) {
+        modal.style.display = "none";
     }
+
+});
+
+
+// SCROLL PROGRESS AND BACK TO TOP
+
+window.addEventListener("scroll", function () {
+
+    const scrollTop = document.documentElement.scrollTop;
+
+    const scrollHeight =
+        document.documentElement.scrollHeight -
+        document.documentElement.clientHeight;
+
+    const progress = (scrollTop / scrollHeight) * 100;
 
     document.getElementById("progressBar").style.width =
         progress + "%";
 
-    var topButton = document.getElementById("topButton");
+    const topButton = document.getElementById("topButton");
 
-    if(scrollTop > 200){
+    if (scrollTop > 300) {
         topButton.style.display = "block";
-    }
-    else{
+    } else {
         topButton.style.display = "none";
     }
 
-};
+});
 
 
 // BACK TO TOP
 
-document.getElementById("topButton").onclick = function(){
+document.getElementById("topButton").addEventListener("click", function () {
 
     window.scrollTo({
-        top:0,
-        behavior:"smooth"
+        top: 0,
+        behavior: "smooth"
     });
 
-};
+});

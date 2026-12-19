@@ -1,206 +1,396 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Chandana - Personal Portfolio</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chandana C M | Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
 <div class="progress-bar" id="progressBar"></div>
 
-<header>
-    <h1>CHANDANA C M</h1>
-    <p>Computer Science Engineering Student</p>
+<header class="navbar">
+    <div class="logo">CC<span>.</span></div>
+
+    <button class="menu-button" id="menuButton">☰</button>
+
+    <nav id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#documents">Biodata & Resume</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="theme-button" id="themeButton">☾</button>
 </header>
 
-<nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#education">Education</a>
-    <a href="resume.html">Resume</a>
-    <a href="biodata.html">Biodata</a>
-    <button id="themeButton">🌙</button>
-</nav>
+<!-- HOME -->
 
-<section id="home" class="hero">
+<section class="hero" id="home">
+
     <div class="hero-content">
         <p class="welcome">WELCOME TO MY PORTFOLIO</p>
-        <h2>Hello, I'm</h2>
-        <h1>Chandana C M</h1>
-        <h3>Future Software Developer</h3>
-        <p>Learning, creating and exploring the world of technology.</p>
-        <a href="resume.html" class="button">View Resume</a>
-        <a href="#projects" class="button second-button">My Projects</a>
-    </div>
 
-    <div class="profile-image">
-        <img src="photo.jpeg" alt="Chandana Profile Photo">
-    </div>
-</section>
+        <h1>Hello, I'm <span>Chandana C M</span></h1>
 
-<section id="about">
-    <h2>About Me</h2>
-    <div class="about-box">
-        <p>
-            I am a Computer Science Engineering student at Rajeev Institute
-            of Technology. I am interested in programming, web development
-            and emerging technologies. I enjoy learning new concepts,
-            improving my technical knowledge and developing creative
-            solutions through projects.
+        <h2>Computer Science Engineering Student</h2>
+
+        <p class="hero-description">
+            I am passionate about technology, programming and creating
+            innovative solutions. Welcome to my personal portfolio
+            where you can explore my skills, education and projects.
         </p>
-        <a href="biodata.html" class="button">View My Biodata</a>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="btn primary-btn">Explore My Work</a>
+            <a href="resume.html" class="btn secondary-btn">View Resume</a>
+        </div>
+
+        <div class="social-links">
+            <a href="https://github.com/chandu-6421"
+               target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+
+            <a href="https://in.linkedin.com/in/chandana-c-m-4b4214427"
+               target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <div class="photo-frame">
+            <img src="photo.jpeg" alt="Chandana C M Profile Photo">
+        </div>
+
+        <div class="photo-decoration"></div>
+
+        <div class="photo-caption">
+            <h3>Chandana C M</h3>
+            <p>Future Software Professional</p>
+        </div>
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="section about-section" id="about">
+
+    <div class="section-heading">
+        <p>GET TO KNOW ME</p>
+        <h2>About Me</h2>
+    </div>
+
+    <div class="about-content">
+
+        <div class="about-card">
+            <h3>Who Am I?</h3>
+
+            <p>
+                I am Chandana C M, a Computer Science Engineering student
+                at Rajeev Institute of Technology. I am interested in
+                programming, web development and emerging technologies.
+            </p>
+
+            <p>
+                I enjoy learning new technologies and developing
+                practical projects that improve my technical knowledge
+                and problem-solving skills.
+            </p>
+
+            <a href="biodata.html" class="text-link">View My Biodata →</a>
+        </div>
+
+        <div class="about-stats">
+            <div class="stat-box">
+                <h3>01</h3>
+                <p>Engineering Student</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>03</h3>
+                <p>Portfolio Projects</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>∞</h3>
+                <p>Learning Mindset</p>
+            </div>
+        </div>
+
     </div>
 </section>
 
-<section id="skills">
-    <h2>My Technical Skills</h2>
+<!-- BIODATA AND RESUME -->
+
+<section class="section documents-section" id="documents">
+
+    <div class="section-heading">
+        <p>MY PERSONAL INFORMATION</p>
+        <h2>Biodata & Resume</h2>
+        <span>Explore my personal details and professional qualifications.</span>
+    </div>
+
+    <div class="document-container">
+
+        <div class="document-card">
+            <div class="document-icon">📄</div>
+            <h3>My Biodata</h3>
+
+            <p>
+                View my personal information, educational background
+                and other basic details.
+            </p>
+
+            <a href="biodata.html" class="btn primary-btn">View Biodata</a>
+        </div>
+
+        <div class="document-card">
+            <div class="document-icon">📋</div>
+            <h3>My Resume</h3>
+
+            <p>
+                Explore my career objective, technical skills,
+                education and project experience.
+            </p>
+
+            <a href="resume.html" class="btn primary-btn">View Resume</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- SKILLS -->
+
+<section class="section skills-section" id="skills">
+
+    <div class="section-heading">
+        <p>MY TECHNICAL KNOWLEDGE</p>
+        <h2>My Skills</h2>
+    </div>
 
     <div class="skills-container">
 
         <div class="skill-card">
+            <div class="skill-icon">💻</div>
             <h3>HTML</h3>
-            <p>85%</p>
-            <div class="skill-box">
-                <div class="skill-level" data-width="85%"></div>
-            </div>
+            <p>Web Page Structure</p>
         </div>
 
         <div class="skill-card">
+            <div class="skill-icon">🎨</div>
             <h3>CSS</h3>
-            <p>75%</p>
-            <div class="skill-box">
-                <div class="skill-level" data-width="75%"></div>
-            </div>
+            <p>Web Page Styling</p>
         </div>
 
         <div class="skill-card">
+            <div class="skill-icon">⚡</div>
             <h3>JavaScript</h3>
-            <p>60%</p>
-            <div class="skill-box">
-                <div class="skill-level" data-width="60%"></div>
-            </div>
+            <p>Interactive Websites</p>
         </div>
 
         <div class="skill-card">
+            <div class="skill-icon">🐍</div>
             <h3>Python</h3>
-            <p>70%</p>
-            <div class="skill-box">
-                <div class="skill-level" data-width="70%"></div>
-            </div>
+            <p>Programming</p>
         </div>
 
         <div class="skill-card">
+            <div class="skill-icon">🗄️</div>
             <h3>MySQL</h3>
-            <p>65%</p>
-            <div class="skill-box">
-                <div class="skill-level" data-width="65%"></div>
-            </div>
+            <p>Database Management</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">🌐</div>
+            <h3>PHP</h3>
+            <p>Web Development</p>
         </div>
 
     </div>
 </section>
 
-<section id="projects">
-    <h2>My Projects</h2>
+<!-- PROJECTS -->
 
-    <div class="filters">
-        <button class="filter active" data-filter="all">All Projects</button>
-        <button class="filter" data-filter="ongoing">Ongoing</button>
-        <button class="filter" data-filter="concept">Concepts</button>
+<section class="section projects-section" id="projects">
+
+    <div class="section-heading">
+        <p>MY RECENT WORK</p>
+        <h2>My Projects</h2>
+        <span>Explore some of my academic and personal projects.</span>
     </div>
 
-    <div class="project-container">
+    <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web Development</button>
+        <button class="filter-btn" data-filter="python">Python</button>
+    </div>
 
-        <div class="project-card" data-category="ongoing">
+    <div class="projects-container">
+
+        <div class="project-card" data-category="python">
             <div class="project-number">01</div>
-            <h3>Smart Hospital Token and Medicine Schedule Management System</h3>
+            <div class="project-icon">🏥</div>
+
+            <h3>Smart Hospital System</h3>
+
             <p>
-                A system designed to manage hospital tokens, doctor
-                availability, prescriptions and medicine schedules.
+                A hospital management project designed to manage
+                patient appointments, doctor details and medicine schedules.
             </p>
-            <span>Python | MySQL | HTML | CSS</span>
+
+            <button class="project-btn"
+                data-title="Smart Hospital Token and Medicine Schedule System"
+                data-description="This project focuses on managing hospital appointments, doctor information, patient details and medicine schedules. It uses Python and MySQL to organize hospital-related information."
+                data-tech="Python, MySQL, Database Management">
+                View Details →
+            </button>
         </div>
 
-        <div class="project-card" data-category="concept">
+        <div class="project-card" data-category="python">
             <div class="project-number">02</div>
-            <h3>AI Agriculture Crop Price Prediction</h3>
+            <div class="project-icon">🌾</div>
+
+            <h3>AI Crop Price Prediction</h3>
+
             <p>
-                A project concept that uses data analysis and machine
-                learning to predict agricultural crop prices.
+                An academic project idea focused on using data and
+                machine learning techniques to predict crop prices.
             </p>
-            <span>Python | Machine Learning</span>
+
+            <button class="project-btn"
+                data-title="AI Crop Price Prediction"
+                data-description="This project idea aims to use historical crop price data and machine learning techniques to estimate future crop prices. The goal is to understand price trends and support agricultural planning."
+                data-tech="Python, Artificial Intelligence, Machine Learning">
+                View Details →
+            </button>
         </div>
 
-        <div class="project-card" data-category="concept">
+        <div class="project-card" data-category="web">
             <div class="project-number">03</div>
+            <div class="project-icon">🌐</div>
+
             <h3>Personal Portfolio Website</h3>
+
             <p>
-                A personal website that presents my profile, education,
-                technical skills, biodata and projects.
+                A responsive personal website developed to showcase
+                my education, skills, projects and resume.
             </p>
-            <span>HTML | CSS | JavaScript</span>
+
+            <button class="project-btn"
+                data-title="Personal Portfolio Website"
+                data-description="This website presents my personal profile, education, technical skills, projects, biodata and resume. It is designed using HTML, CSS and JavaScript."
+                data-tech="HTML, CSS, JavaScript">
+                View Details →
+            </button>
         </div>
 
     </div>
 </section>
 
-<section id="education">
-    <h2>Educational Background</h2>
+<!-- EDUCATION -->
+
+<section class="section education-section" id="education">
+
+    <div class="section-heading">
+        <p>MY ACADEMIC BACKGROUND</p>
+        <h2>Education</h2>
+    </div>
 
     <div class="timeline">
 
-        <div class="education-card">
-            <span>Current Education</span>
-            <h3>Rajeev Institute of Technology</h3>
-            <p>Computer Science Engineering</p>
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+
+            <div class="timeline-content">
+                <h3>Bachelor of Engineering</h3>
+                <p>Computer Science Engineering</p>
+                <h4>Rajeev Institute of Technology</h4>
+            </div>
         </div>
 
-        <div class="education-card">
-            <span>Pre-University</span>
-            <h3>Mangalore PU College</h3>
-            <p>Pre-University Education</p>
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+
+            <div class="timeline-content">
+                <h3>Pre-University Education</h3>
+                <h4>Mangalore PU College</h4>
+            </div>
         </div>
 
-        <div class="education-card">
-            <span>Secondary Education</span>
-            <h3>Government Girls High School</h3>
-            <p>School Education</p>
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+
+            <div class="timeline-content">
+                <h3>School Education</h3>
+                <h4>Government Girls High School</h4>
+            </div>
         </div>
 
     </div>
 </section>
 
-<section id="goals">
-    <h2>My Career Goals</h2>
+<!-- CONTACT -->
 
-    <div class="goal-container">
-        <div class="goal-card">
-            <h3>01. Learn</h3>
-            <p>Improve my programming knowledge and learn new technologies.</p>
-        </div>
+<section class="section contact-section" id="contact">
 
-        <div class="goal-card">
-            <h3>02. Create</h3>
-            <p>Develop useful applications and practical projects.</p>
-        </div>
+    <div class="section-heading">
+        <p>LET'S CONNECT</p>
+        <h2>Contact Me</h2>
+        <span>You can connect with me through my social profiles.</span>
+    </div>
 
-        <div class="goal-card">
-            <h3>03. Achieve</h3>
-            <p>Build a successful career in the software development field.</p>
-        </div>
+    <div class="contact-container">
+
+        <a href="https://github.com/chandu-6421"
+           target="_blank" rel="noopener noreferrer" class="contact-card">
+
+            <div>💻</div>
+            <h3>GitHub</h3>
+            <p>chandu-6421</p>
+            <span>Visit Profile →</span>
+        </a>
+
+        <a href="https://in.linkedin.com/in/chandana-c-m-4b4214427"
+           target="_blank" rel="noopener noreferrer" class="contact-card">
+
+            <div>🔗</div>
+            <h3>LinkedIn</h3>
+            <p>Chandana C M</p>
+            <span>Visit Profile →</span>
+        </a>
+
     </div>
 </section>
+
+<!-- FOOTER -->
 
 <footer>
-    <h3>Chandana C M</h3>
-    <p>Computer Science Engineering Student</p>
-    <p>© 2026 My Personal Portfolio</p>
-    <p>Designed with creativity ♡</p>
+    <h3>Chandana C M<span>.</span></h3>
+    <p>Designed with passion and creativity.</p>
+    <p>© 2026 Chandana C M. All Rights Reserved.</p>
 </footer>
+
+<!-- PROJECT POPUP -->
+
+<div class="modal" id="projectModal">
+
+    <div class="modal-content">
+        <button class="close-modal" id="closeModal">&times;</button>
+
+        <p>PROJECT DETAILS</p>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDescription"></p>
+
+        <h4>Technologies Used</h4>
+        <p id="modalTechnologies"></p>
+    </div>
+
+</div>
 
 <button id="topButton">↑</button>
 
